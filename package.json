@@ -20,7 +20,7 @@
   "homepage": "https://github.com/Dbono-dev/yaml-action#readme",
   "devDependencies": {
     "@actions/core": "^3.0.1",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "fs": "^0.0.1-security",
     "path": "^0.12.7",
     "yaml": "^2.8.3"
